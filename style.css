@@ -1,0 +1,711 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+/*///////////////////////////////////////////////////////////////////////////////////
+
+Over er for alt, under er header
+
+/////////////////////////////////////////////////////////////////////////////////////////////*/
+ 
+/* Alright, header linker til hver eneste side. Hver eneste header ser nå lik ut */
+
+.header {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100px;
+    
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+
+    background: #040C14;
+
+    border-bottom: 3px solid blueviolet;
+}
+/*/////////////////////////////////////////777
+
+Under meg er menyen for header, meny handler om hvor den er. 
+Nav handler om farge, og hvordan den skal see ut ang hvilken side du er på
+
+//////////////////////////////////////////////////*/
+.meny { 
+    display: flex;
+
+    width: 500px;
+    flex-direction: row;
+    justify-content: space-around;
+    color: #E8F0F7;
+
+}
+
+nav a {
+    color: #93aebf;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+nav a.active {
+    color: #E8F0F7;
+}
+
+nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 2px;
+    background-color: #39F0A0;
+}
+
+nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
+    color: white;
+}
+/*///////////////////////////////////////////////////////////////////////////////////
+
+Footer under
+
+/////////////////////////////////////////////////////////////////////////////////////////////*/
+ 
+.footer {
+
+    position: static;
+    padding-top: 200px;
+
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding: 0 40px;
+
+    background: #040C14;
+    color: #E8F0F7;
+}
+
+.contact-footer {
+
+    padding: 30px;
+    width: 400px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around
+}
+
+/* ///////////////////////////////////////////////////////////777
+
+
+
+
+
+
+
+
+
+HER ER SIDE 1 
+UNDER DETTE ALTSÅ
+
+
+
+
+
+
+
+
+
+
+SIDE 1 SIDE 1 SIDE 1 SIDE 1 SIDE 1
+
+Under er hero (altså hoved inholdet)
+
+////////////////////////////////////////////////////////////////////////////*/
+/*.hero {
+    min-height: 750px;
+    background: #081521;
+    padding-top: 100px;
+} */
+/*Det over gjør ingenting ^^*/
+
+.index-hero {
+    --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
+    --bg-bottom: #07191a ; /*Er bund bakgrunds fargen*/
+    --card: #12283f; /*filler navn for nå, kommer ikke på et beskrivende ett*/
+    --heading: #9ae8f5;
+    --text: #e6e6e6;
+    --muted: #9fb3c8;
+    --purple: #b388ff;
+    --green: #3af0a3;
+    --cyan: #9ae8f5;
+
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    padding: 24px 24px 96px;
+
+    padding-top: 100px;
+}
+
+.selvbilde {padding: 50px;}
+.text {
+    display: flex;
+
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 50px 10px;
+    color: white;
+}
+#title {
+    color: #39F0A0;
+    font-size: larger;
+}
+#navn {
+    padding-top: 25px;
+    color: #9BE8F5;
+}
+#info {
+    max-width: 350px;
+    padding-top: 25px;
+/*    font-size: large; */
+}
+
+/*///////////////////////////////////////////////
+
+Under er knapper, og mindre knapper, på hoved siden
+
+
+7///////////////////////////////////////////////////////////////7*/
+
+.store-knapper {
+    display: flex;
+    padding: 2px;
+    max-width: 350px;
+/*  border: 2px solid white; */
+    justify-content: space-between;
+    text-decoration: none;
+}
+
+/*//////////////       Under er contact knappen                 //////////////7*/
+
+
+.contact-knapp  {
+    color: #102941;
+    background-color: #39F0A0;
+    border: 2px solid #39F0A0;
+    border-radius: 20px; /* Har noe å si for hvor rund den er*/
+    padding: 15px;
+ /*   transition: transform 0.25s ease, box-shadow 0.25s ease;  Virker ikke som det funker*/
+}
+
+/* unvisited link */
+.contact-knapp a:link {
+  color: #102941;
+  text-decoration: none;
+}
+
+/* visited link */
+.contact-knapp a:visited {
+  color: #102941;
+  text-decoration: none;
+}
+
+/* mouse over link */
+.contact-knapp a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+/* selected link */
+.contact-knapp a:active {
+  color: #102941;
+  text-decoration: none;
+}
+/*//////////////       Under er project knappen                 //////////////7*/
+
+
+
+.project-knapp {
+    color: #B388FF;
+    background-color: #102941;
+    border: 2px solid #B388FF;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+/*Stjal det rett fra w3school*/
+
+/* unvisited link */
+.project-knapp a:link {
+  color: #B388FF;
+  text-decoration: none;
+}
+
+/* visited link */
+.project-knapp a:visited {
+  color: #B388FF;
+  text-decoration: none;
+}
+
+/* mouse over link */
+.project-knapp a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+/* selected link */
+.project-knapp a:active {
+  color: #B388FF;
+  text-decoration: none;
+}
+
+/*//////////////////////////////////////////////////////////////////
+
+Små knapper
+
+////////////////////*/
+
+.små-knapper {
+    display: flex;
+    padding-top: 20px;
+    max-width: 320px;
+    justify-content: space-between;
+}
+
+.små-knapper p {
+    color: #B388FF;
+    background-color: #102941;
+    border: 2px solid #B388FF;
+    border-radius: 18px;
+    padding: 8px;
+}
+
+/*/////////////////////////////////////////////////////////////////////////////////////////////////////777777777777
+
+Nå begyner vi på side 2
+
+////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+
+
+.text-2 {
+    display: flex;
+
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: space-between;
+
+    max-width: 600px;
+    padding: 60px;
+    color: white;
+}
+#title-2 {
+    color: #39F0A0;
+    font-size: larger;
+}
+#navn-2 {
+    padding-top: 25px;
+    color: #9BE8F5;
+}
+#info-2 {
+    max-width: 350px;
+    padding-top: 25px;
+}
+/*//////////////////////////////////////////////////////////////////////////////////////////////7
+
+
+
+////////////////////////////////////////////////////////////////////////////////////////////*/
+
+.hjemme-prosjekter-box {
+    max-width: 600px;
+    height: 200px;
+    padding: 0px 60px 60px 60px; /*trengte å skrive det sånn, så det ikke ble dobbelt gap mellom text tbh*/
+}
+
+#hjemme-prosjekt-text {
+    color: white;
+}
+
+.home-project-knapp { /*gjør også ingenting*/
+    display: flex;
+    padding-top: 30px;
+    width: 500px;
+    justify-content: space-between;
+}
+
+
+
+/*//////////////////////////////////////////7
+
+sånn at de ser ut sånn som jeg vil
+
+///////////////////////////////////*/
+#test1  {
+    background-color: #102941;
+    border-radius: 20px; 
+    padding: 5px;
+    border: 2px solid #B388FF;
+    box-shadow: 0 0 20px rgba(179, 136, 255, 0.5);
+
+}
+
+/*Er et ekspiriment*/
+.loft {
+    display: flex;
+    flex-direction: column;
+    max-width: 335px;        /* samme bredde som kortene på en bred skjerm */
+    padding: 20px;
+    background: #12283F;     /* kortfargen */
+    border-radius: 24px;
+    overflow: hidden;        /* bilder følger de runde hjørnene */
+    color: #E6EEF5;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.loft:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(233, 220, 220, 0.35);
+}
+
+
+/* For dem som har slått av animasjoner */
+@media (prefers-reduced-motion: reduce) {
+    .loft { transition: none; }
+    .loft:hover { transform: none; }
+}
+
+
+
+
+
+
+/*/////////////////////////////////////////////////////////////////////////////////////*/
+#test2  {
+    background-color: #102941;
+    border-radius: 20px; 
+    padding: 5px;
+    border: 2px solid #B388FF;
+}
+#test3  {
+    background-color: #102941;
+    border-radius: 20px; 
+    padding: 5px;
+    border: 2px solid #B388FF;
+    
+}
+
+#test4  {
+    background-color: #102941;
+    border-radius: 20px; 
+    padding: 5px;
+    border: 2px solid #B388FF;
+}
+
+/*//////////////////////////////////////////////////////////7
+
+
+Over er test id, sånn at den ser ut sånn som jeg vil
+
+///////////////////////////////////////////////////////////////////////////////////*/
+
+
+/* unvisited link */
+.home-project-knapp a:link {
+    color: #B388FF;
+    text-decoration: none;
+}
+
+/* visited link */
+.home-project-knapp a:visited {
+  color: #B388FF;
+  text-decoration: none;
+}
+
+/* mouse over link */
+.home-project-knapp a:hover {
+  color: #39F0A0;
+  text-decoration: none;
+}
+
+/* selected link */
+.home-project-knapp a:active {
+  color: #B388FF;
+  text-decoration: none;
+}
+
+.my-video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 40px;
+    float: right;
+/*   border: 2px solid white; */
+    color: white;
+}
+
+
+
+/*///////////////////////////////////////////////////////////////////////7
+
+Under er side 3 (PROJECTS)
+
+///////////////////////////////////////////////////////////////////////*/
+
+.projects {
+    color: white;
+    padding: 50px;
+}
+
+.projects h1 {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.project-classes {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    height: 500px;
+  
+
+    border: 2px solid white;
+    justify-content: space-around;
+}
+
+/*/////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+.project1 {
+    background-color: #B388FF;
+    height: 400px;
+    max-width: 300px;
+    border: 2px solid red;
+    border-radius: 25px;
+}
+
+.project1-picture {
+    display: flex;
+    max-width: 100%;
+    max-height: 200px;
+    min-height: 200px;
+    background-color: brown;
+
+    z-index: -1000;
+}
+
+.project1-info {
+    padding: 10px;
+}
+
+.programmer-burkt {
+    display: flex;
+    align-items: flex-end;
+}
+
+
+
+
+.project2 {
+    padding: 10px;
+    background-color: #39F0A0;
+    height: 200px;
+    width: 350px;
+    border: 2px solid yellow;
+}
+
+.project3 {
+    padding: 10px;
+    background-color: #B388FF;
+    height: 200px;
+    width: 350px;
+    border: 2px solid red;
+}
+
+.project4 {
+    padding: 10px;
+    background-color: #39F0A0;
+    height: 200px;
+    width: 350px;
+    border: 2px solid yellow;
+}
+
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+                    HEr skal det jobbes, vi prøver noe nytt
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+
+/* Jeg har først nå lært om varabler i css, og noe som heter css grid. Noe jeg begge kommer til å prøve å bruke*/
+
+.projects {
+
+    --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
+    --bg-bottom: #07191a ; /*Er bund bakgrunds fargen*/
+    --card: #12283f; /*filler navn for nå, kommer ikke på et beskrivende ett*/
+    --heading: #9ae8f5;
+    --text: #e6e6e6;
+    --muted: #9fb3c8;
+    --purple: #b388ff;
+    --green: #3af0a3;
+    --cyan: #9ae8f5;
+
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    padding: 24px 24px 96px;
+    
+}
+
+.projects-tittel { /*sånn at jeg kan slette hero*/
+    padding-top: 150px;
+}
+.projects *, .projects *::before, .projects *::after {box-sizing: border-box;}
+
+.projects-tittel,
+.group,
+.grid { max-width: 1100px; margin-left: auto; margin-right: auto; }
+
+.projects-title {
+    margin-top: 0;
+    margin-bottom: 48px;
+    font-weight: 300;
+    font-size: clamp(44px, 7vw, 72px);
+    line-height: 1.1;
+    color: var(--heading);
+}
+.group + .group {margin-top: 72px;}
+
+
+.group-title {
+    margin: 0 0 24px;
+    font-weight: 400;
+    font-size: 22px;
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: var(--potet);
+    border-radius: 24px;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-16px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.35);
+}
+
+.card-media {
+    aspect-ratio: 16 / 10;
+    background: var(--purple);
+}
+
+.card:nth-child(3n+2) .card-media { background: var(--green); }
+.card:nth-child(3n+3) .card-media { background: var(--cyan); }
+
+.card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 20px 28px;
+
+}
+.card-meta {
+    margin: 0 0 12px;
+    font-size: 12px;
+    color: var(--muted);
+}
+.card-title {
+    margin: 0 0 8px;
+    font-weight: 400;
+    font-size: 18px;
+}
+.card-text {
+    margin: 0 0 24px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: auto 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tags li {
+    padding: 2px 12px;
+    border: 1px solid var(--purple);
+    border-radius: 999px;
+    font-size: 14px;
+    color: var(--purple);
+}
+
+.card:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .grid {grid-template-columns: repeat(2, 1fr); gap:32px;}
+}
+
+@media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr;}
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {transition: none;}
+    .card:hover {transform: none;}
+}
