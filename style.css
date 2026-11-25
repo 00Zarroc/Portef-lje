@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
+    max-width: 100%;
 }
 
 
@@ -15,7 +16,7 @@ Over er for alt, under er header
 /* Alright, header linker til hver eneste side. Hver eneste header ser nå lik ut */
 
 .header {
-    position: fixed;
+    position: sticky;
 
     top: 0;
     left: 0;
@@ -34,7 +35,7 @@ Over er for alt, under er header
 
     background: #040C14;
 
-    border-bottom: 3px solid blueviolet;
+    border-bottom: 3px solid #39F0A0; /* Kan hende jeg sletter helle dritten*/
 }
 /*/////////////////////////////////////////777
 
@@ -45,7 +46,8 @@ Nav handler om farge, og hvordan den skal see ut ang hvilken side du er på
 .meny { 
     display: flex;
 
-    width: 500px;
+    max-width: 500px;
+    gap: 40px;
     flex-direction: row;
     justify-content: space-around;
     color: #E8F0F7;
@@ -76,6 +78,21 @@ nav a.active::after {
 nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     color: white;
 }
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction:column ;
+        height: auto;
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .meny {
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
 /*///////////////////////////////////////////////////////////////////////////////////
 
 Footer under
@@ -85,7 +102,6 @@ Footer under
 .footer {
 
     position: static;
-    padding-top: 200px;
 
     width: 100%;
     height: 100px;
@@ -111,6 +127,15 @@ Footer under
     align-items: center;
     justify-content: space-around
 }
+
+
+/*///////////////////////////////// BAre for nå /////////////////////////*/
+.hero {
+    min-height: 750px;
+    background: #081521;
+    padding-top: 100px;
+} 
+/*Det over gjør ingenting, på index og projects ^^*/
 
 /* ///////////////////////////////////////////////////////////777
 
@@ -139,12 +164,6 @@ SIDE 1 SIDE 1 SIDE 1 SIDE 1 SIDE 1
 Under er hero (altså hoved inholdet)
 
 ////////////////////////////////////////////////////////////////////////////*/
-/*.hero {
-    min-height: 750px;
-    background: #081521;
-    padding-top: 100px;
-} */
-/*Det over gjør ingenting ^^*/
 
 .index-hero {
     --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
@@ -162,31 +181,39 @@ Under er hero (altså hoved inholdet)
     background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
     padding: 24px 24px 96px;
 
-    padding-top: 100px;
+    padding-top: 150px;
 }
 
-.selvbilde {padding: 50px;}
-.text {
-    display: flex;
+.selvbilde {padding-left: 50px;}
 
-    align-items: flex-start;
+.index-home {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    max-width: 1100px;
     flex-direction: column;
-    justify-content: space-between;
-
-    padding: 50px 10px;
-    color: white;
+    gap: 64px;
 }
-#title {
-    color: #39F0A0;
-    font-size: larger;
+.index-innhold {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.index-text {
+    display: flex;
+    color: white;
+    flex-direction: column;
+    gap: 16px;
+}
+#index-title {
+    color: var(--green);
+    
 }
 #navn {
-    padding-top: 25px;
     color: #9BE8F5;
 }
-#info {
+#index-info {
     max-width: 350px;
-    padding-top: 25px;
 /*    font-size: large; */
 }
 
@@ -199,11 +226,8 @@ Under er knapper, og mindre knapper, på hoved siden
 
 .store-knapper {
     display: flex;
-    padding: 2px;
-    max-width: 350px;
-/*  border: 2px solid white; */
-    justify-content: space-between;
-    text-decoration: none;
+    gap: 16px;
+    max-width: 400px;
 }
 
 /*//////////////       Under er contact knappen                 //////////////7*/
@@ -218,28 +242,20 @@ Under er knapper, og mindre knapper, på hoved siden
  /*   transition: transform 0.25s ease, box-shadow 0.25s ease;  Virker ikke som det funker*/
 }
 
-/* unvisited link */
-.contact-knapp a:link {
+/* For knappen i all tilstand */
+.contact-knapp a {
   color: #102941;
   text-decoration: none;
 }
 
-/* visited link */
-.contact-knapp a:visited {
-  color: #102941;
-  text-decoration: none;
-}
-
-/* mouse over link */
+/* Farge, når hover */
 .contact-knapp a:hover {
   color: white;
-  text-decoration: none;
 }
 
-/* selected link */
+/* Sånn at den går tilbake etter trykk (trengs ikke)*/
 .contact-knapp a:active {
   color: #102941;
-  text-decoration: none;
 }
 /*//////////////       Under er project knappen                 //////////////7*/
 
@@ -255,28 +271,20 @@ Under er knapper, og mindre knapper, på hoved siden
 
 /*Stjal det rett fra w3school*/
 
-/* unvisited link */
-.project-knapp a:link {
+/* Generel for projects */
+.project-knapp a {
   color: #B388FF;
   text-decoration: none;
 }
 
-/* visited link */
-.project-knapp a:visited {
-  color: #B388FF;
-  text-decoration: none;
-}
-
-/* mouse over link */
+/*Lik som contact */
 .project-knapp a:hover {
   color: white;
-  text-decoration: none;
 }
 
-/* selected link */
+/*Lik som på contact*/
 .project-knapp a:active {
   color: #B388FF;
-  text-decoration: none;
 }
 
 /*//////////////////////////////////////////////////////////////////
@@ -285,20 +293,54 @@ Små knapper
 
 ////////////////////*/
 
-.små-knapper {
+.index-tags {
     display: flex;
+    flex-wrap: wrap;
     padding-top: 20px;
-    max-width: 320px;
-    justify-content: space-between;
 }
 
-.små-knapper p {
-    color: #B388FF;
-    background-color: #102941;
-    border: 2px solid #B388FF;
-    border-radius: 18px;
-    padding: 8px;
+@media (max-width: 900px) {
+    .index-home {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .selvbilde {
+        display: flex;
+        justify-content: center;
+    }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /*/////////////////////////////////////////////////////////////////////////////////////////////////////777777777777
 
