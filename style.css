@@ -181,7 +181,7 @@ Under er hero (altså hoved inholdet)
     background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
     padding: 24px 24px 96px;
 
-    padding-top: 150px;
+    padding-top: 100px;
 }
 
 .selvbilde {padding-left: 50px;}
@@ -205,7 +205,7 @@ Under er hero (altså hoved inholdet)
     flex-direction: column;
     gap: 16px;
 }
-#index-title {
+#title {
     color: var(--green);
     
 }
@@ -228,8 +228,20 @@ Under er knapper, og mindre knapper, på hoved siden
     display: flex;
     gap: 16px;
     max-width: 400px;
+    transition: transform 2.5s ease, box-shadow 2.5s ease;
 }
 
+.contact-knapp:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px var(--purple); /*Ikke bestemt farge enda*/
+    color: var(--purple);
+}
+
+.project-knapp:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px var(--green); /*Ikke bestemt farge enda*/
+    color: var(--purple);
+}
 /*//////////////       Under er contact knappen                 //////////////7*/
 
 
@@ -250,7 +262,7 @@ Under er knapper, og mindre knapper, på hoved siden
 
 /* Farge, når hover */
 .contact-knapp a:hover {
-  color: white;
+  color: var(--purple);
 }
 
 /* Sånn at den går tilbake etter trykk (trengs ikke)*/
@@ -279,7 +291,7 @@ Under er knapper, og mindre knapper, på hoved siden
 
 /*Lik som contact */
 .project-knapp a:hover {
-  color: white;
+  color: var(--green);
 }
 
 /*Lik som på contact*/
@@ -348,89 +360,102 @@ Nå begyner vi på side 2
 
 ////////////////////////////////////////////////////////////////////////////////////////////////*/
 
+.about-hero {
+    --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
+    --bg-bottom: #07191a ; /*Er bund bakgrunds fargen*/
+    --card: #12283f; /*filler navn for nå, kommer ikke på et beskrivende ett*/
+    --heading: #9ae8f5;
+    --text: #e6e6e6;
+    --muted: #9fb3c8;
+    --purple: #b388ff;
+    --green: #3af0a3;
+    --cyan: #9ae8f5;
 
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    padding: 24px 24px 96px;
 
-.text-2 {
-    display: flex;
+    padding-top: 70px;
+}
 
-    align-items: flex-start;
+/*About side, er diven som indeholder hele siden (altså alt untatt header & footer*/
+.about-side { 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1200px;
     flex-direction: column;
-    justify-content: space-between;
-
-    max-width: 600px;
-    padding: 60px;
-    color: white;
-}
-#title-2 {
-    color: #39F0A0;
-    font-size: larger;
-}
-#navn-2 {
-    padding-top: 25px;
-    color: #9BE8F5;
-}
-#info-2 {
-    max-width: 350px;
-    padding-top: 25px;
-}
-/*//////////////////////////////////////////////////////////////////////////////////////////////7
-
-
-
-////////////////////////////////////////////////////////////////////////////////////////////*/
-
-.hjemme-prosjekter-box {
-    max-width: 600px;
-    height: 200px;
-    padding: 0px 60px 60px 60px; /*trengte å skrive det sånn, så det ikke ble dobbelt gap mellom text tbh*/
+    gap: 64px;
+    color: var(--text);
 }
 
-#hjemme-prosjekt-text {
-    color: white;
-}
-
-.home-project-knapp { /*gjør også ingenting*/
+/*about inhold, er diven som inneholder all text. For nå alt untenom videoen. Så alt i den første Css grid "boxen" */
+/*In reality gjør den bare space mellom de 2 divene (text og hjemme prosjekter)*/
+.about-innhold {
     display: flex;
-    padding-top: 30px;
-    width: 500px;
-    justify-content: space-between;
+    flex-direction: column;
+    gap: 32px;
 }
 
+#about-title {
+    color: var(--green);
+}
+#about-navn {
+    padding-top: 20px;
+}
+#about-info {
+    padding-top: 20px;
+}
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+.about-tag {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: auto 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+/*Home projects er diven for lenkene til det som skal være hjemme prosjektene mine. Men slettet mye så gjør ikke så mye RN*/
+/*Wow, gjør bare hvor stor den er ...*/
 
 
-/*//////////////////////////////////////////7
 
-sånn at de ser ut sånn som jeg vil
-
-///////////////////////////////////*/
-#test1  {
-    background-color: #102941;
-    border-radius: 20px; 
-    padding: 5px;
-    border: 2px solid #B388FF;
-    box-shadow: 0 0 20px rgba(179, 136, 255, 0.5);
-
+.about-tag a {
+    border: 1px solid var(--purple);
+    color: var(--purple);
 }
 
 /*Er et ekspiriment*/
 .loft {
     display: flex;
     flex-direction: column;
-    max-width: 335px;        /* samme bredde som kortene på en bred skjerm */
-    padding: 20px;
-    background: #12283F;     /* kortfargen */
+    max-width: 300px;        /* Slettet tidligere note, det virker som den ikke gjør noe */
+    padding: 15px;
     border-radius: 24px;
     overflow: hidden;        /* bilder følger de runde hjørnene */
-    color: #E6EEF5;
     text-decoration: none;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 
 .loft:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 16px 32px rgba(233, 220, 220, 0.35);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 18px var(--purple);
 }
 
+.my-video { 
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/*                    Mobil Layout                             */
 
 /* For dem som har slått av animasjoner */
 @media (prefers-reduced-motion: reduce) {
@@ -438,12 +463,22 @@ sånn at de ser ut sånn som jeg vil
     .loft:hover { transform: none; }
 }
 
-
+@media (max-width: 900px) {
+    .about-side {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .my-video {
+        display: flex;
+        justify-content: center;
+    }
+}
 
 
 
 
 /*/////////////////////////////////////////////////////////////////////////////////////*/
+/*
 #test2  {
     background-color: #102941;
     border-radius: 20px; 
@@ -464,7 +499,7 @@ sånn at de ser ut sånn som jeg vil
     padding: 5px;
     border: 2px solid #B388FF;
 }
-
+*/
 /*//////////////////////////////////////////////////////////7
 
 
@@ -472,41 +507,111 @@ Over er test id, sånn at den ser ut sånn som jeg vil
 
 ///////////////////////////////////////////////////////////////////////////////////*/
 
-
-/* unvisited link */
+/* Gjør liksom ingenting
 .home-project-knapp a:link {
     color: #B388FF;
     text-decoration: none;
 }
 
-/* visited link */
+
 .home-project-knapp a:visited {
   color: #B388FF;
   text-decoration: none;
 }
 
-/* mouse over link */
 .home-project-knapp a:hover {
   color: #39F0A0;
   text-decoration: none;
 }
 
-/* selected link */
+
 .home-project-knapp a:active {
   color: #B388FF;
   text-decoration: none;
 }
+*/
 
+/*
 .my-video {
     display: flex;
     flex-direction: column;
     align-items: center;
 
     padding: 40px;
-    float: right;
-/*   border: 2px solid white; */
+    float: right;   
+    border: 2px solid white; 
     color: white;
 }
+
+*/
+
+
+
+/* Fikser det senere
+.text-2 {
+    max-width: 600px;
+    padding: 60px;
+
+}
+#title-2 {
+    color: #39F0A0;
+    font-size: larger;
+}
+#navn-2 {
+    padding-top: 25px;
+    color: #9BE8F5;
+}
+#info-2 {
+    max-width: 350px;
+    padding-top: 25px;
+}
+    */ /*
+.hjemme-prosjekter-box {
+    max-width: 600px;
+    height: 200px;
+    padding: 0px 60px 60px 60px; trengte å skrive det sånn, så det ikke ble dobbelt gap mellom text tbh
+}
+*/
+/*
+#hjemme-prosjekt-text {
+    Gjør ingenting
+}
+*/
+
+/*gjør noe*/
+/*
+.home-project-knapp { 
+    display: flex;
+    padding-top: 30px;
+    width: 500px;
+    justify-content: space-between;
+}
+*/
+
+
+/*//////////////////////////////////////////7
+
+sånn at de ser ut sånn som jeg vil
+
+///////////////////////////////////*/
+/*
+#test1  {
+    background-color: #102941;
+    border-radius: 20px; 
+    padding: 5px;
+    border: 2px solid #B388FF;
+    box-shadow: 0 0 20px rgba(179, 136, 255, 0.5);
+}
+
+*/
+
+
+
+
+
+
+
+
 
 
 
@@ -665,7 +770,7 @@ Under er side 3 (PROJECTS)
 .card {
     display: flex;
     flex-direction: column;
-    background: var(--potet);
+    background: var(--potet); /*uhhrrr?*/ /*HAHA dette var et filler navn, før jeg byttet det til card. Men jeg likte veldig godt hvordan kortet liksom kom ut av siden. Så tror ikke jeg trenger det*/
     border-radius: 24px;
     overflow: hidden;
     color: inherit;

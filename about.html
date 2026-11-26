@@ -17,50 +17,51 @@
             </nav>       
     </div>
         
-<!--Alright
+<!--Alright Over meg er header, under burde hero være, under der footer. Men footer funker igjen ikke uten hero med tanke på hvordan koden er skrevet -->
 
-Over meg er header, under burde hero være, under der footer. Men footer funker igjen ikke uten hero med tanke på hvordan koden er skrevet
+<section class="about-hero"> <!--Viktig, den er bakgrund og at bla bla-->
 
--->
-    <div class="hero">
-        <div class="about-side">   <!-- Gjør ingenting rn-->
-            <div class="my-video">
-                <h2>Video about me</h2>
-                    <video controls width="400" height="360" autoplay loop muted>
-                        <source src="movie.mp4" type="video/mp4">
-                        <source src="movie.ogg" type="video/ogg">
-                        Your browser does not support HTML video.
-                    </video>
-            </div>
-            <div class="text-2">
-                <p id="title-2">WEB DEVELOPER AND DESIGNER</p>
+<div class="about-side">   <!-- GJør nå, css grid osv-->
+    <div class="about-innhold"> <!-- Gjør display flex, column gap. (er space'en mellom about me og hjemmeprosjekter)-->
+        <div class="about-text">  <!-- Ingenting, NVM gjør noe for CSS grid placement-->
+            <p id="about-title">WEB DEVELOPER AND DESIGNER</p> <!-- Linker til index tittelen, sier bare noe om farge-->
+            <h1 id="about-navn">Henrik Hasle</h1> <!-- Ingenting for nå. Kan lenke den til index navn, eller ikke. Har ikke bestemt meg enda-->
+            <p id="about-info"> <!--Gjør ingenting heller-->I'm a developer and designer who likes making things. 
+            I'm studying at VGS Kuben and building projetcs in my spare time, from websites, apps to prints and logos
+            </p>
+        </div>
+<!--Vel her ble det noe, burde forandre på ting her senere (funksjoner)-->   
+    
+        <div class="hjemme-prosjekter-box"> <!-- Gjør for nå ingenting-->
+            <p id="hjemme-prosjekt-text"> <!-- Gjør igjen ingenting-->Most of my projects are based in school. But i have also done some at home,
+                they are mostly vibecoded based on my on the fly ideas and needs. 
+                They are just things i felt i could improve and wanted done quick.</p>
 
-                <h1 id="navn-2">Henrik Hasle</h1>
-
-                <p id="info-2">I'm a developer and designer who likes making things. 
-                I'm studying at VGS Kuben and building projetcs in my spare time, from websites, apps to prints and logos
-                </p>
-            </div>
-        <!--Vel her ble det noe, burde forandre på ting her senere (funksjoner)-->   
-            
-            <div class="hjemme-prosjekter-box">
-            
-                <p id="hjemme-prosjekt-text">Most of my projects are based in school. But i have also done some at home,
-                    they are mostly vibecoded based on my on the fly ideas and needs. 
-                    They are just things i felt i could improve and wanted done quick.</p>
-
-                <div class="home-projects">
-                    <div class="home-project-knapp">
-                        <a class="loft" href="projects.html" id="test1">Nettside for trearbeid</a>
-                        <a class="loft" href="projects.html" id="test2">Personlig kalender</a>
-                        <a class="loft" href="projects.html" id="test3">Trello-copy</a>
-                        <a class="loft" href="projects.html" id="test4">BranchLog</a>
-                    </div>
-                </div>  
-            </div>
+            <div class="home-projects"> <!--Gjør ingenting-->
+                <div class="about-tags"> <!-- Gjør veldig mye, men burde nok forandre på ting-->
+                    <ul class="about-tag">
+                        <a class="loft" href="projects.html">Nettside for trearbeid</a>
+                        <a class="loft" href="projects.html">Personlig kalender</a>
+                        <a class="loft" href="projects.html">Trello-copy</a>
+                        <a class="loft" href="projects.html">BranchLog</a>
+                    </ul>
+                   
+                </div>
+            </div>  
         </div>
     </div>
+    <div class="my-video"> <!-- Gjør ingenting-->
+        <h2>Video about me</h2>
+            <video controls width="400" height="360" autoplay loop muted>
+                <source src="movie.mp4" type="video/mp4">
+                <source src="movie.ogg" type="video/ogg">
+                Your browser does not support HTML video.
+            </video>
+    </div>
 
+</div>
+
+</section>
     <div class="footer">
         <div class="contact-footer">
             <p>henrikhasle07@gmail.com</p>
