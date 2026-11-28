@@ -402,6 +402,7 @@ Nå begyner vi på side 2
 }
 #about-navn {
     padding-top: 20px;
+    color: var(--cyan);
 }
 #about-info {
     padding-top: 20px;
