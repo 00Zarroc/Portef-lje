@@ -6,52 +6,34 @@
     max-width: 100%;
 }
 
-
-/*///////////////////////////////////////////////////////////////////////////////////
-
-Over er for alt, under er header
-
-/////////////////////////////////////////////////////////////////////////////////////////////*/
- 
+/*          Over er for alt, under er header                */
 /* Alright, header linker til hver eneste side. Hver eneste header ser nå lik ut */
 
 .header {
     position: sticky;
-
     top: 0;
     left: 0;
-
     width: 100%;
     height: 100px;
-    
     z-index: 1000;
 
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-
     padding: 0 40px;
-
     background: #040C14;
-
     border-bottom: 3px solid #39F0A0; /* Kan hende jeg sletter helle dritten*/
 }
-/*/////////////////////////////////////////777
-
-Under meg er menyen for header, meny handler om hvor den er. 
-Nav handler om farge, og hvordan den skal see ut ang hvilken side du er på
-
-//////////////////////////////////////////////////*/
+/*  Under meg er menyen for header, meny handler om hvor den er. 
+    Nav handler om farge, og hvordan den skal see ut ang hvilken side du er på*/
 .meny { 
     display: flex;
-
     max-width: 500px;
     gap: 40px;
     flex-direction: row;
     justify-content: space-around;
     color: #E8F0F7;
-
 }
 
 nav a {
@@ -93,14 +75,9 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     }
 }
 
-/*///////////////////////////////////////////////////////////////////////////////////
+/*          Footer under            */
 
-Footer under
-
-/////////////////////////////////////////////////////////////////////////////////////////////*/
- 
 .footer {
-
     position: static;
 
     width: 100%;
@@ -110,9 +87,7 @@ Footer under
     flex-direction: row;
     align-items: center;
     justify-content: flex-end;
-
     padding: 0 40px;
-
     background: #040C14;
     color: #E8F0F7;
 }
@@ -121,49 +96,13 @@ Footer under
 
     padding: 30px;
     width: 400px;
-
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-around
 }
 
-
-/*///////////////////////////////// BAre for nå /////////////////////////*/
-.hero {
-    min-height: 750px;
-    background: #081521;
-    padding-top: 100px;
-} 
-/*Det over gjør ingenting, på index og projects ^^*/
-
-/* ///////////////////////////////////////////////////////////777
-
-
-
-
-
-
-
-
-
-HER ER SIDE 1 
-UNDER DETTE ALTSÅ
-
-
-
-
-
-
-
-
-
-
-SIDE 1 SIDE 1 SIDE 1 SIDE 1 SIDE 1
-
-Under er hero (altså hoved inholdet)
-
-////////////////////////////////////////////////////////////////////////////*/
+/*                    Under her er Side 1                                  */
 
 .index-hero {
     --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
@@ -180,7 +119,6 @@ Under er hero (altså hoved inholdet)
     color: var(--text);
     background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
     padding: 24px 24px 96px;
-
     padding-top: 100px;
 }
 
@@ -204,25 +142,16 @@ Under er hero (altså hoved inholdet)
     color: white;
     flex-direction: column;
     gap: 16px;
+    max-width: 350px;
 }
 #title {
-    color: var(--green);
-    
+    color: var(--green);  
 }
 #navn {
-    color: #9BE8F5;
-}
-#index-info {
-    max-width: 350px;
-/*    font-size: large; */
+    color: var(--cyan); /*Byttet nå uker etterpå fordi jeg har slettet 400 linjer her, for å få ting mer rydding og orgentlig*/
 }
 
-/*///////////////////////////////////////////////
-
-Under er knapper, og mindre knapper, på hoved siden
-
-
-7///////////////////////////////////////////////////////////////7*/
+/*Under er knappene til hoved siden, store og små*/
 
 .store-knapper {
     display: flex;
@@ -243,7 +172,6 @@ Under er knapper, og mindre knapper, på hoved siden
     color: var(--purple);
 }
 /*//////////////       Under er contact knappen                 //////////////7*/
-
 
 .contact-knapp  {
     color: #102941;
@@ -271,9 +199,7 @@ Under er knapper, og mindre knapper, på hoved siden
 }
 /*//////////////       Under er project knappen                 //////////////7*/
 
-
-
-.project-knapp {
+.project-knapp { /*Alt dette mener jeg å huske er tatt rett fra w3school*/
     color: #B388FF;
     background-color: #102941;
     border: 2px solid #B388FF;
@@ -281,7 +207,6 @@ Under er knapper, og mindre knapper, på hoved siden
     padding: 15px;
 }
 
-/*Stjal det rett fra w3school*/
 
 /* Generel for projects */
 .project-knapp a {
@@ -299,11 +224,7 @@ Under er knapper, og mindre knapper, på hoved siden
   color: #B388FF;
 }
 
-/*//////////////////////////////////////////////////////////////////
-
-Små knapper
-
-////////////////////*/
+/*Små knapper */
 
 .index-tags {
     display: flex;
@@ -311,6 +232,7 @@ Små knapper
     padding-top: 20px;
 }
 
+/*     Sånn at skalerer til forskellige størrelser     */
 @media (max-width: 900px) {
     .index-home {
         grid-template-columns: 1fr;
@@ -322,43 +244,7 @@ Små knapper
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/*/////////////////////////////////////////////////////////////////////////////////////////////////////777777777777
-
-Nå begyner vi på side 2
-
-////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*                  Nå er vi på about siden. Altså side 2                        */
 
 .about-hero {
     --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
@@ -426,8 +312,6 @@ Nå begyner vi på side 2
 /*Home projects er diven for lenkene til det som skal være hjemme prosjektene mine. Men slettet mye så gjør ikke så mye RN*/
 /*Wow, gjør bare hvor stor den er ...*/
 
-
-
 .about-tag a {
     border: 1px solid var(--purple);
     color: var(--purple);
@@ -476,243 +360,7 @@ Nå begyner vi på side 2
 }
 
 
-
-
-/*/////////////////////////////////////////////////////////////////////////////////////*/
-/*
-#test2  {
-    background-color: #102941;
-    border-radius: 20px; 
-    padding: 5px;
-    border: 2px solid #B388FF;
-}
-#test3  {
-    background-color: #102941;
-    border-radius: 20px; 
-    padding: 5px;
-    border: 2px solid #B388FF;
-    
-}
-
-#test4  {
-    background-color: #102941;
-    border-radius: 20px; 
-    padding: 5px;
-    border: 2px solid #B388FF;
-}
-*/
-/*//////////////////////////////////////////////////////////7
-
-
-Over er test id, sånn at den ser ut sånn som jeg vil
-
-///////////////////////////////////////////////////////////////////////////////////*/
-
-/* Gjør liksom ingenting
-.home-project-knapp a:link {
-    color: #B388FF;
-    text-decoration: none;
-}
-
-
-.home-project-knapp a:visited {
-  color: #B388FF;
-  text-decoration: none;
-}
-
-.home-project-knapp a:hover {
-  color: #39F0A0;
-  text-decoration: none;
-}
-
-
-.home-project-knapp a:active {
-  color: #B388FF;
-  text-decoration: none;
-}
-*/
-
-/*
-.my-video {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    padding: 40px;
-    float: right;   
-    border: 2px solid white; 
-    color: white;
-}
-
-*/
-
-
-
-/* Fikser det senere
-.text-2 {
-    max-width: 600px;
-    padding: 60px;
-
-}
-#title-2 {
-    color: #39F0A0;
-    font-size: larger;
-}
-#navn-2 {
-    padding-top: 25px;
-    color: #9BE8F5;
-}
-#info-2 {
-    max-width: 350px;
-    padding-top: 25px;
-}
-    */ /*
-.hjemme-prosjekter-box {
-    max-width: 600px;
-    height: 200px;
-    padding: 0px 60px 60px 60px; trengte å skrive det sånn, så det ikke ble dobbelt gap mellom text tbh
-}
-*/
-/*
-#hjemme-prosjekt-text {
-    Gjør ingenting
-}
-*/
-
-/*gjør noe*/
-/*
-.home-project-knapp { 
-    display: flex;
-    padding-top: 30px;
-    width: 500px;
-    justify-content: space-between;
-}
-*/
-
-
-/*//////////////////////////////////////////7
-
-sånn at de ser ut sånn som jeg vil
-
-///////////////////////////////////*/
-/*
-#test1  {
-    background-color: #102941;
-    border-radius: 20px; 
-    padding: 5px;
-    border: 2px solid #B388FF;
-    box-shadow: 0 0 20px rgba(179, 136, 255, 0.5);
-}
-
-*/
-
-
-
-
-
-
-
-
-
-
-
-/*///////////////////////////////////////////////////////////////////////7
-
-Under er side 3 (PROJECTS)
-
-///////////////////////////////////////////////////////////////////////*/
-
-.projects {
-    color: white;
-    padding: 50px;
-}
-
-.projects h1 {
-    display: flex;
-    justify-content: center;
-    padding-bottom: 20px;
-}
-
-.project-classes {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-
-    height: 500px;
-  
-
-    border: 2px solid white;
-    justify-content: space-around;
-}
-
-/*/////////////////////////////////////////////////////////////////////////////////////////////
-
-
-
-
-/////////////////////////////////////////////////////////////////////////////////////////////////////*/
-
-.project1 {
-    background-color: #B388FF;
-    height: 400px;
-    max-width: 300px;
-    border: 2px solid red;
-    border-radius: 25px;
-}
-
-.project1-picture {
-    display: flex;
-    max-width: 100%;
-    max-height: 200px;
-    min-height: 200px;
-    background-color: brown;
-
-    z-index: -1000;
-}
-
-.project1-info {
-    padding: 10px;
-}
-
-.programmer-burkt {
-    display: flex;
-    align-items: flex-end;
-}
-
-
-
-
-.project2 {
-    padding: 10px;
-    background-color: #39F0A0;
-    height: 200px;
-    width: 350px;
-    border: 2px solid yellow;
-}
-
-.project3 {
-    padding: 10px;
-    background-color: #B388FF;
-    height: 200px;
-    width: 350px;
-    border: 2px solid red;
-}
-
-.project4 {
-    padding: 10px;
-    background-color: #39F0A0;
-    height: 200px;
-    width: 350px;
-    border: 2px solid yellow;
-}
-
-/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-
-                    HEr skal det jobbes, vi prøver noe nytt
-
-
-//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
-
+/*          Her er side 3, THE MASTERPICE*/
 
 /* Jeg har først nå lært om varabler i css, og noe som heter css grid. Noe jeg begge kommer til å prøve å bruke*/
 
@@ -737,6 +385,9 @@ Under er side 3 (PROJECTS)
 
 .projects-tittel { /*sånn at jeg kan slette hero*/
     padding-top: 150px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
 }
 .projects *, .projects *::before, .projects *::after {box-sizing: border-box;}
 
@@ -753,7 +404,6 @@ Under er side 3 (PROJECTS)
     color: var(--heading);
 }
 .group + .group {margin-top: 72px;}
-
 
 .group-title {
     margin: 0 0 24px;
@@ -856,4 +506,107 @@ Under er side 3 (PROJECTS)
 @media (prefers-reduced-motion: reduce) {
     .card {transition: none;}
     .card:hover {transform: none;}
+}
+
+/*              Her har vi side 4, nemlig the contact page              */
+
+.contact-hero {
+    --bg-top: #0a1a4a ; /*Top bakgrundsfarge*/
+    --bg-bottom: #07191a ; /*Er bund bakgrunds fargen*/
+    --card: #12283f; /*filler navn for nå, kommer ikke på et beskrivende ett*/
+    --heading: #9ae8f5;
+    --text: #e6e6e6;
+    --muted: #9fb3c8;
+    --purple: #b388ff;
+    --green: #3af0a3;
+    --cyan: #9ae8f5;
+    --contact: #000080;
+
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    padding: 24px 24px 96px;
+
+    padding-top: 70px; 
+}
+
+.contact-side {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1400px;
+    flex-direction: column;
+    gap: 30px;
+    color: var(--text);
+   
+}
+.lets_talk h1{
+    color: var(--cyan);
+    padding-bottom: 40px;
+}
+/*
+.lets_talk {
+    border: 2px solid var(--green);
+}*/
+
+/*Jeg lover at det skal være temp*/
+.potet2 {
+    padding-bottom: 30px;
+}
+
+#about-email {
+    color: var(--muted);
+    gap: -10px;
+}
+#about-gmail {
+    padding-top: 10px;
+}
+.contact-info {
+    padding-top: 30px;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.contact-gmail {
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-color: var(--card);
+}
+.contact-skjema h1 {
+    display: flex;
+    justify-content: center;
+    color: var(--green);
+    padding-bottom: 40px;
+    
+}
+.contact-skjema {
+    color: white;
+    border: 2px solid var(--contact);
+    background-color: var(--card);
+    min-width: 800px;
+    min-height: 600px;
+    border-radius: 8px;
+}
+.contact-skjema-info {
+    display: flex;
+    flex-direction: column;
+
+    gap: 40px;
+
+    padding: 40px;
+    border: 2px solid var(--text);
+    opacity: 80%; /*Temp*/
+    border-radius: 8px;
+}
+.contact-skjema-info p {
+    border: 2px solid var(--text);
+    padding: 10px;
+
+    background-color: var(--bg-top); /*Temp, burde være grønn*/
+    border-radius: 8px;
+}
+#contact-skjema-submit {
+    display: flex;
+    justify-content: center;
 }
