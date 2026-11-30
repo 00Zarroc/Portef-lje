@@ -1,12 +1,21 @@
+/*Stjerne har noe å si for alt, hvordan alt funker osv*/
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    box-sizing: border-box; /*Her handler det om å includere padding og border så ting ikke går utenfor boxer etc */
     scroll-behavior: smooth;
     max-width: 100%;
 }
 
-/*          Over er for alt, under er header                */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter", system-ui, sans-serif;
+    background: #07191a;
+}
+.footer { margin-top: auto; } 
+/*          Over er for alt, under er header                
 /* Alright, header linker til hver eneste side. Hver eneste header ser nå lik ut */
 
 .header {
@@ -23,7 +32,7 @@
     justify-content: space-between;
     padding: 0 40px;
     background: #040C14;
-    border-bottom: 3px solid #39F0A0; /* Kan hende jeg sletter helle dritten*/
+    border-bottom: 3px solid #3af0a3; /* Kan hende jeg sletter helle dritten*/
 }
 /*  Under meg er menyen for header, meny handler om hvor den er. 
     Nav handler om farge, og hvordan den skal see ut ang hvilken side du er på*/
@@ -43,24 +52,24 @@ nav a {
     transition: color 0.2s ease;
 }
 
-nav a.active {
+nav a.active { /*I HTML, har jeg sagt at den siden du er på er satt til active, sånn at bare den vises som hvit med undertone*/
     color: #E8F0F7;
 }
 
-nav a.active::after {
+nav a.active::after { /*Det her er rett og slett bare undertonen (den grønne linjen)*/
     content: "";
     position: absolute;
     left: 0;
     bottom: -8px;
     width: 100%;
     height: 2px;
-    background-color: #39F0A0;
+    background-color: #3af0a3;
 }
 
-nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
+nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for å vise at det er en lenke til en annen side*/
     color: white;
 }
-
+/*Her har vi sånn at menyen i mobil view, ser ok ut */  /*har ikke testet med faktisk logo enda da*/
 @media (max-width: 600px) {
     .header {
         flex-direction:column ;
@@ -122,14 +131,15 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     padding-top: 100px;
 }
 
-.selvbilde {padding-left: 50px;}
+
 
 .index-home {
     display: grid;
     grid-template-columns: repeat(2,1fr);
     max-width: 1100px;
-    flex-direction: column;
     gap: 64px;
+
+    margin: 0 auto  /*Sentrerer alt på siden, sånn at det passer på store og små skjermer alike*/
 }
 .index-innhold {
     display: flex;
@@ -153,7 +163,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 
 /*Under er knappene til hoved siden, store og små*/
 
-.store-knapper {
+.store-knapper { /*Har noe å si for hvor store de er*/
     display: flex;
     gap: 16px;
     max-width: 500px;
@@ -163,24 +173,24 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     transform: translateY(-8px);
     box-shadow: 0 16px 32px var(--green); /*Ikke bestemt farge enda*/
     color: var(--bg-bottom);
-    transition: transform 1.0s ease, box-shadow 1.0s ease;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 
 .project-knapp:hover {
     transform: translateY(-8px);
     box-shadow: 0 16px 32px var(--purple); /*Ikke bestemt farge enda*/
     color: var(--purple);
-    transition: transform 1.0s ease, box-shadow 1.0s ease;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 /*//////////////       Under er contact knappen                 //////////////7*/
 
 .contact-knapp {
-    color: #102941;
-    background-color: #39F0A0;
-    border: 2px solid #39F0A0;
+    color: var(--green);
+    background-color: var(--card);
+    border: 2px solid var(--green);
     border-radius: 20px; /* Har noe å si for hvor rund den er*/
     padding: 15px;
-    transition: transform 1.0s ease, box-shadow 1.0s ease; 
+    transition: transform 0.5s ease, box-shadow 0.5s ease; 
 }
 
 .project-knapp { /*Alt dette mener jeg å huske er tatt rett fra w3school*/
@@ -189,7 +199,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     border: 2px solid #B388FF;
     border-radius: 20px;
     padding: 15px;
-    transition: transform 1.0s ease, box-shadow 1.0s ease; 
+    transition: transform 0.5s ease, box-shadow 0.5s ease; 
 }
 /* For knappen i all tilstand */
 .store-knapper a {
@@ -202,16 +212,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
   color: var(--text);
 }
 
-/* Sånn at den går tilbake etter trykk (trengs ikke)*/
-.contact-knapp a:active {
-  color: #102941;
-}
 /*//////////////       Under er project knappen                 //////////////7*/
-
-/*Lik som contact */
-.test-prosjekt a:hover {
-  color: var(--text);
-}
 
 /*Lik som på contact*/
 .project-knapp:active {
@@ -264,9 +265,10 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     max-width: 1400px;                  /*Litt temp egentlig, vil bare see på noe*/
-    flex-direction: column;
     gap: 64px; /*Hvor stor plass mellom de 2 radene*/
     color: var(--text);
+
+    margin: 0 auto
 }
 
 /*about inhold, er diven som inneholder all text. For nå alt untenom videoen. Så alt i den første Css grid "boxen" */
@@ -378,7 +380,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 }
 
 .projects-tittel { /*sånn at jeg kan slette hero*/
-    padding-top: 150px;
+    padding-top: 100px;
     display: flex;
     justify-content: center;
     padding-bottom: 20px;
@@ -389,14 +391,6 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 .group,
 .grid { max-width: 1100px; margin-left: auto; margin-right: auto; }
 
-.projects-title {
-    margin-top: 0;
-    margin-bottom: 48px;
-    font-weight: 300;
-    font-size: clamp(44px, 7vw, 72px);
-    line-height: 1.1;
-    color: var(--heading);
-}
 .group + .group {margin-top: 72px;}
 
 .group-title {
