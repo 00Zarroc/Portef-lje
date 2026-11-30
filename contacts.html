@@ -21,9 +21,9 @@
             </nav>       
     </div>
         
-<section class="contact-hero">
-
+<main class="contact-hero">
     <div class="contact-side">
+
         <div class="lets_talk">
             <div class="contact-info">
                 <h1>Let's Talk</h1>
@@ -35,36 +35,35 @@
             </div>
             <div class="contact-gmail">
                 <p id="about-email"><strong>Email</strong></p>
-                <p id="about-gmail">henrikhasle07@gmail.com</p>
+                <p id="about-gmail">
+                    <a href="mailto:hehaa049@osloskolen.no">hehaa49@osloskolen.no</a></p>
             </div>
         </div>
 
-        <div class="contact-skjema">
-            <h1>Contact-information</h1>
-            <div class="contact-skjema-info">
-                <p>Name</p>
-                <p>Email</p>
-                <p>Message</p>
-                <p id="contact-skjema-submit">Submit</p>
-            </div>
+    <form class="contact-skjema" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="06ab2507-ef29-4abf-8f59-bf6884777501">
+        <input type="hidden" name="subject" value="Ny melding fra nettsiden">
 
-   <!--        <form id="contact-Form" action="">
-                <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="navn" name="name" placeholder="Jane Doe" required />
-                </div>
+        <h2>Send a message</h2>
 
-                <div class="form-group">
-                    <label for="email">Email Adress</label>
-                    <input type="email" id="email" name="email" placeholder="JaneDoe@gmail.com">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
 
-                </div>
-            </form>
-        -->
-        </div>
+        <label for="email">E-post</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <!-- Skjult felt som stopper enkel spam -->
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+        <button type="submit">Send</button>
+    </form>
+ 
     </div>
 
-</section>
+</main>
 
 
 

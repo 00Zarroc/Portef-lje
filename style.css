@@ -515,6 +515,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     --green: #3af0a3;
     --cyan: #9ae8f5;
     --contact: #000080;
+    --error: #ff8a8a;
 
     font-family: "Inter", system-ui, sans-serif;
     color: var(--text);
@@ -526,13 +527,25 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 
 .contact-side {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    max-width: 1400px;
-    flex-direction: column;
-    gap: 30px;
+    grid-template-columns: repeat(2, 1fr); /*Sånn at text går til venstre og skjema til høyre*/
+    align-items: start;
+    gap: 60px;
+    max-width: 1200px;
+    margin:0 auto;
     color: var(--text);
    
 }
+
+/*      Tekst Siden         */
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    color: var(--text);
+    gap: 30px;
+}
+
 .lets_talk h1{
     color: var(--cyan);
     padding-bottom: 40px;
@@ -541,62 +554,132 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 /*Jeg lover at det skal være temp*/
 .potet2 {
     padding-bottom: 30px;
+    line-height: 1.7;
 }
 
-#about-email {
-    color: var(--muted);
-    gap: -10px;
-}
-#about-gmail {
-    padding-top: 10px;
-}
-.contact-info {
-    padding-top: 30px;
-    color: var(--text);
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-}
 .contact-gmail {
     padding: 20px;
     border: 2px solid black;
     border-radius: 12px;
     background-color: var(--card);
 }
-.contact-skjema h1 {
-    display: flex;
-    justify-content: center;
+
+#about-email {
+    margin: 0;
+    color: var(--muted);
+}
+
+#about-gmail {
+    margin: 0;
+    padding-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+#about-gmail a {
+    color: var(--text);
+    text-decoration: none;
+}
+#about-gmail a:hover {
     color: var(--green);
-    padding-bottom: 40px;
-    
+    text-decoration: underline;
 }
-.contact-skjema {
-    color: white;
-    border: 2px solid var(--contact);
-    background-color: var(--card);
-    min-width: 800px;
-    min-height: 600px;
-    border-radius: 8px;
-}
-.contact-skjema-info {
+
+
+
+/*  ///////////////////////////////////////////////////////*/
+
+.contact-hero .contact-skjema {
     display: flex;
     flex-direction: column;
+    width: 100%; /*safegard, vanlivvis auto pg av grid*/
+    margin: 30px 0 0;
+    padding: 32px;
+    background-color: var(--card);
+    border: 2px solid black;
+    border-radius: 12px;
+}
 
-    gap: 40px;
+.contact-hero .contact-skjema h2 {
+    margin: 0 0 24px;
+    text-align: center;
+    font-weight: 500;
+    color: var(--green);
+}
 
-    padding: 40px;
-    border: 2px solid var(--text);
-    opacity: 80%; /*Temp*/
+.contact-hero .contact-skjema label {
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.contact-hero .contact-skjema input,
+.contact-hero .contact-skjema textarea {
+    width: 100%;
+    margin: 0 0 20px;
+    padding: 12px 14px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--text);
+    background-color: var(--bg-top);
+    border: 2px solid #5f7a99;
     border-radius: 8px;
 }
-.contact-skjema-info p {
-    border: 2px solid var(--text);
-    padding: 10px;
 
-    background-color: var(--bg-top); /*Temp, burde være grønn*/
-    border-radius: 8px;
+.contact-hero .contact-skjema textarea {
+    min-height: 150px;
+    resize: vertical;
 }
-#contact-skjema-submit {
-    display: flex;
-    justify-content: center;
+
+.contact-hero .contact-skjema input:focus,
+.contact-hero .contact-skjema textarea:focus {
+    outline: none;
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(58, 240, 163, 0.25);
+}
+
+.contact-hero .contact-skjema input:user-invalid,
+.contact-hero .contact-skjema textarea:user-invalid {
+    border-color: var(--error);
+}
+
+.contact-hero .contact-skjema button {
+    align-self: center;
+    min-width: 180px;
+    margin-top: 4px;
+    padding: 12px 32px;
+    font: inherit;
+    font-weight: 500;
+    color: var(--bg-bottom);
+    background-color: var(--green);
+    border: 3px solid var(--bg-bottom);
+    border-radius: 24px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.contact-hero .contact-skjema button:hover {
+    background-color: var(--cyan);
+}
+
+.contact-hero .contact-skjema button:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+
+/*          Mobil layout        */
+
+@media (max-width:800px){
+    .contact-hero {
+        padding: 30px 16px 60px;
+    }
+
+    .contact-side {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .contact-hero .contact-skjema {
+        padding: 24px 18px;
+    }
 }
