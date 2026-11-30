@@ -156,41 +156,50 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 .store-knapper {
     display: flex;
     gap: 16px;
-    max-width: 400px;
-    transition: transform 2.5s ease, box-shadow 2.5s ease;
+    max-width: 500px;
 }
 
 .contact-knapp:hover {
     transform: translateY(-8px);
-    box-shadow: 0 16px 32px var(--purple); /*Ikke bestemt farge enda*/
-    color: var(--purple);
+    box-shadow: 0 16px 32px var(--green); /*Ikke bestemt farge enda*/
+    color: var(--bg-bottom);
+    transition: transform 1.0s ease, box-shadow 1.0s ease;
 }
 
 .project-knapp:hover {
     transform: translateY(-8px);
-    box-shadow: 0 16px 32px var(--green); /*Ikke bestemt farge enda*/
+    box-shadow: 0 16px 32px var(--purple); /*Ikke bestemt farge enda*/
     color: var(--purple);
+    transition: transform 1.0s ease, box-shadow 1.0s ease;
 }
 /*//////////////       Under er contact knappen                 //////////////7*/
 
-.contact-knapp  {
+.contact-knapp {
     color: #102941;
     background-color: #39F0A0;
     border: 2px solid #39F0A0;
     border-radius: 20px; /* Har noe å si for hvor rund den er*/
     padding: 15px;
- /*   transition: transform 0.25s ease, box-shadow 0.25s ease;  Virker ikke som det funker*/
+    transition: transform 1.0s ease, box-shadow 1.0s ease; 
 }
 
+.project-knapp { /*Alt dette mener jeg å huske er tatt rett fra w3school*/
+    color: #B388FF;
+    background-color: #102941;
+    border: 2px solid #B388FF;
+    border-radius: 20px;
+    padding: 15px;
+    transition: transform 1.0s ease, box-shadow 1.0s ease; 
+}
 /* For knappen i all tilstand */
-.contact-knapp a {
+.store-knapper a {
   color: #102941;
   text-decoration: none;
 }
 
 /* Farge, når hover */
-.contact-knapp a:hover {
-  color: var(--purple);
+.store-knapper :hover {
+  color: var(--text);
 }
 
 /* Sånn at den går tilbake etter trykk (trengs ikke)*/
@@ -199,28 +208,13 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 }
 /*//////////////       Under er project knappen                 //////////////7*/
 
-.project-knapp { /*Alt dette mener jeg å huske er tatt rett fra w3school*/
-    color: #B388FF;
-    background-color: #102941;
-    border: 2px solid #B388FF;
-    border-radius: 20px;
-    padding: 15px;
-}
-
-
-/* Generel for projects */
-.project-knapp a {
-  color: #B388FF;
-  text-decoration: none;
-}
-
 /*Lik som contact */
-.project-knapp a:hover {
-  color: var(--green);
+.test-prosjekt a:hover {
+  color: var(--text);
 }
 
 /*Lik som på contact*/
-.project-knapp a:active {
+.project-knapp:active {
   color: #B388FF;
 }
 
@@ -269,9 +263,9 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 .about-side { 
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    max-width: 1200px;
+    max-width: 1400px;                  /*Litt temp egentlig, vil bare see på noe*/
     flex-direction: column;
-    gap: 64px;
+    gap: 64px; /*Hvor stor plass mellom de 2 radene*/
     color: var(--text);
 }
 
@@ -280,18 +274,18 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
 .about-innhold {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 52px;
 }
 
 #about-title {
     color: var(--green);
 }
 #about-navn {
-    padding-top: 20px;
+    padding-top: 30px;
     color: var(--cyan);
 }
 #about-info {
-    padding-top: 20px;
+    padding-top: 30px;
 }
 
 .about-tags {
@@ -326,11 +320,11 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     border-radius: 24px;
     overflow: hidden;        /* bilder følger de runde hjørnene */
     text-decoration: none;
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    transition: transform 0.8s ease, box-shadow 0.8s ease;
 }
 
 .loft:hover {
-    transform: translateY(-4px);
+    transform: translateY(-8px);
     box-shadow: 0 10px 18px var(--purple);
 }
 
@@ -543,10 +537,6 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene*/
     color: var(--cyan);
     padding-bottom: 40px;
 }
-/*
-.lets_talk {
-    border: 2px solid var(--green);
-}*/
 
 /*Jeg lover at det skal være temp*/
 .potet2 {

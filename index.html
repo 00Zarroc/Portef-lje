@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Portefølje</title>
 </head>
@@ -18,43 +21,47 @@
     </div>
 <!------------------------------------------------- De får lov til å bli------------------------------------------------------------------------------------------------>
 <section class="index-hero">
-
-<div class="index-home"> <!-- Temporary navn (håper jeg)-->
-    <div class="selvbilde">
-        <img src="Bilder/Selvportrett.webp" alt="Bilde av meg">
-    </div> 
-
-    <div class="index-innhold">
-        <div class="index-text">
-            <h3 id="title">WEB DEVELOPER AND DESIGNER</h3>
-            <h1 id="navn">Henrik Hasle</h1>
-            <p id="index-info">I'm a developer and designer who likes making things. 
-                I'm studying at VGS Kuben and building projetcs in my spare time, from websites, apps to prints and logos
-            </p>
-        </div>
-        <div class=""> <!-- Den er ikke linket opp i css, men det funker så ikke rør det-->
-            <div class="store-knapper">
-                <div class="contact-knapp">
-                    <a href="contacts.html"><h2>Contact me</h2></a>
+    <div class="index-home">
+        <div class="selvbilde">
+            <img src="Bilder/Selvportrett.webp" alt="Bilde av meg">
+        </div> 
+<!--2 foreledre divs sånn at css grid funker bra-->
+        <div class="index-innhold">
+            <div class="index-text">
+                <h3 id="title">WEB DEVELOPER AND DESIGNER</h3>
+                <h1 id="navn">Henrik Hasle</h1>
+                <p id="index-info">I'm a developer and designer who likes making things. 
+                    I'm studying at VGS Kuben and building projetcs in my spare time, from websites, apps to prints and logos
+                </p>
+            </div>
+            <div class="knapper"> <!-- Den er ikke linket opp i css, men det funker så ikke rør det-->
+                <div class="store-knapper">
+                    <div class="test-prosjekt1">
+                        <a href="contacts.html">
+                            <div class="contact-knapp"><h2>Contact me</h2></div>
+                        </a>
+                    </div>
+                        
+                    <div class="test-prosjekt2">
+                        <a href="projects.html">
+                            <div class="project-knapp"><h2>View Projects</h2></div>
+                        </a>
+                    </div>
                 </div>
-                <div class="project-knapp">
-                    <a href="projects.html"><h2>View Projects</h2></a>
+                <div class="index-tags">
+                    <ul class="tags"> <!-- Her bruker jeg tags klassen jeg lagde til side 3 på nytt bare-->
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Figma</li>
+                    <li>Illustrator</li>
+                    <li>Premier</li>
+                 <!--   <li>i dunno</li> Liten spøk for nå-->
+
+                    </ul>
                 </div>
             </div>
-            <div class="index-tags">
-                <ul class="tags"> <!-- Her bruker jeg tags klassen jeg lagde til side 3 på nytt bare-->
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Figma</li>
-                <li>Illustrator</li>
-                <li>Premier</li>
-                <li>i dunno</li> <!--Liten spøk for nå-->
-
-                </ul>
-            </div>
         </div>
-     </div>
-</div>
+    </div>
 </section>
 
     <div class="footer">
