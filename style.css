@@ -34,6 +34,9 @@ body {
     background: #040C14;
     border-bottom: 3px solid #3af0a3; /* Kan hende jeg sletter helle dritten*/
 }
+
+#logo {max-height: 100px;}
+
 /*  Under meg er menyen for header, meny handler om hvor den er. 
     Nav handler om farge, og hvordan den skal see ut ang hvilken side du er på*/
 .meny { 
@@ -451,6 +454,13 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 .card:nth-child(3n+3) .card-media { background: var(--cyan); }
 
 .card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#stop-motion { /*jeg legger det inn her, selv om jeg kunne bare lagt det under img med en , Det er bare ikke like morsomt */
     width: 100%;
     height: 100%;
     object-fit: cover;
