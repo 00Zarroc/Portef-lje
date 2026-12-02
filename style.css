@@ -15,7 +15,7 @@ body {
     background: #07191a;
 }
 .footer { margin-top: auto; } 
-/*          Over er for alt, under er header                
+/*          Over er for alt, under er header     */           
 /* Alright, header linker til hver eneste side. Hver eneste header ser nå lik ut */
 
 .header {
@@ -42,7 +42,7 @@ body {
     gap: 40px;
     flex-direction: row;
     justify-content: space-around;
-    color: #E8F0F7;
+    color: var(--text); /*Byttet fra hard kodet, til nå at den arves*/
 }
 
 nav a {
@@ -53,7 +53,7 @@ nav a {
 }
 
 nav a.active { /*I HTML, har jeg sagt at den siden du er på er satt til active, sånn at bare den vises som hvit med undertone*/
-    color: #E8F0F7;
+    color: #E8F0F7; /*Denne funker ikke som hard kodet?*/
 }
 
 nav a.active::after { /*Det her er rett og slett bare undertonen (den grønne linjen)*/
@@ -83,6 +83,10 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
         gap: 20px;
     }
 }
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+
+
 
 /*          Footer under            */
 
@@ -104,12 +108,28 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 .contact-footer {
 
     padding: 30px;
-    width: 400px;
+    width: 500px;
     display: flex;
     flex-direction: row;
     align-items: center;
+    flex-wrap: wrap;
     justify-content: space-around
+    
 }
+
+.contact-footer a {
+
+    color: var(--text); /*arves*/
+    text-decoration: none;
+}
+
+.contact-footer a:hover {
+
+    color: #3af0a3;
+    text-decoration: none;
+}
+
+
 
 /*                    Under her er Side 1                                  */
 
@@ -133,7 +153,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 
 
 
-.index-home {
+.index-home { /*For alt på siden*/
     display: grid;
     grid-template-columns: repeat(2,1fr);
     max-width: 1100px;
@@ -141,31 +161,31 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 
     margin: 0 auto  /*Sentrerer alt på siden, sånn at det passer på store og små skjermer alike*/
 }
-.index-innhold {
+.index-innhold { /*Alt untatt bildet*/
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 44px;
 }
 
-.index-text {
+.index-text { /*Den spesifikke text delen*/
     display: flex;
     color: white;
     flex-direction: column;
-    gap: 16px;
+    gap: 24px;
     max-width: 350px;
 }
 #title {
-    color: var(--green);  
+    color: var(--purple);  
 }
 #navn {
-    color: var(--cyan); /*Byttet nå uker etterpå fordi jeg har slettet 400 linjer her, for å få ting mer rydding og orgentlig*/
+    color: var(--green); /*Byttet nå uker etterpå fordi jeg har slettet 400 linjer her, for å få ting mer rydding og orgentlig*/
 }
 
 /*Under er knappene til hoved siden, store og små*/
 
 .store-knapper { /*Har noe å si for hvor store de er*/
     display: flex;
-    gap: 16px;
+    gap: 20px;
     max-width: 500px;
 }
 
@@ -280,11 +300,11 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 }
 
 #about-title {
-    color: var(--green);
+    color: var(--purple);
 }
 #about-navn {
     padding-top: 30px;
-    color: var(--cyan);
+    color: var(--green);
 }
 #about-info {
     padding-top: 30px;
@@ -541,7 +561,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 }
 
 .lets_talk h1{
-    color: var(--cyan);
+    color: var(--green);
     padding-bottom: 40px;
 }
 
@@ -553,7 +573,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 
 .contact-gmail {
     padding: 20px;
-    border: 2px solid black;
+    border: 2px solid var(--purple);
     border-radius: 12px;
     background-color: var(--card);
 }
@@ -589,7 +609,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
     margin: 30px 0 0;
     padding: 32px;
     background-color: var(--card);
-    border: 2px solid black;
+    border: 2px solid var(--purple);
     border-radius: 12px;
 }
 
@@ -615,7 +635,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
     font-size: 16px;
     color: var(--text);
     background-color: var(--bg-top);
-    border: 2px solid #5f7a99;
+    border: 2px solid var(--purple);
     border-radius: 8px;
 }
 
@@ -636,6 +656,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
     border-color: var(--error);
 }
 
+
 .contact-hero .contact-skjema button {
     align-self: center;
     min-width: 180px;
@@ -644,7 +665,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
     font: inherit;
     font-weight: 500;
     color: var(--bg-bottom);
-    background-color: var(--green);
+    background-color: var(--purple);
     border: 3px solid var(--bg-bottom);
     border-radius: 24px;
     cursor: pointer;
@@ -652,14 +673,18 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 }
 
 .contact-hero .contact-skjema button:hover {
-    background-color: var(--cyan);
+    background-color: var(--green);
 }
 
 .contact-hero .contact-skjema button:focus-visible {
     outline: 3px solid var(--text);
     outline-offset: 3px;
 }
-
+.contact-hero .contact-skjema:has(:user-invalid) button,
+.contact-hero .contact-skjema:has(:user-invalid) button:hover  { /*Funket etter jeg googlet og la til :has()*/
+    background-color: var(--error);
+    border-color: var(--bg-bottom);
+}
 
 /*          Mobil layout        */
 
