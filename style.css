@@ -8,7 +8,7 @@
 }
 
 body {
-    min-height: 100vh;
+    min-height: 100vh; /*Sånn at det skulle stoppe og være hvite ting alltid bare pure background (vh = % of the page) */
     display: flex;
     flex-direction: column;
     font-family: "Inter", system-ui, sans-serif;
@@ -450,9 +450,6 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
     background: var(--purple);
 }
 
-.card:nth-child(3n+2) .card-media { background: var(--green); }
-.card:nth-child(3n+3) .card-media { background: var(--cyan); }
-
 .card-media img {
     width: 100%;
     height: 100%;
@@ -468,7 +465,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 }
 
 .card-body {
-    flex: 1;
+    flex: 1; /*Forteller det inne i til å vokse eller krympe til størrelsen av konteiner'en */
     display: flex;
     flex-direction: column;
     padding: 16px 20px 28px;
