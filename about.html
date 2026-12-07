@@ -8,48 +8,61 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   
     <link rel="stylesheet" href="style.css">
-    <title>About</title>
+    <title>Om</title>
 </head>
 <body>
     <div class="header">
         <a href="index.html"><img id="logo" src="Bilder/HH-logo-white.png" alt="logo"></a>
             <nav class="meny">
-                <a href="index.html"><h3>Home</h3></a>
-                <a href="about.html" class="active"><h3>About</h3></a>  
-                <a href="projects.html"><h3>Projects</h3></a>
-                <a href="contacts.html"><h3>Contact</h3></a> 
+                <a href="index.html"><h3>Hjem</h3></a>
+                <a href="about.html" class="active"><h3>Om</h3></a>  
+                <a href="projects.html"><h3>Prosjekter</h3></a>
+                <a href="contacts.html"><h3>Kontakt</h3></a> 
             </nav>       
     </div>
         
 <!--Alright Over meg er header, under burde hero være, under der footer. Men footer funker igjen ikke uten hero med tanke på hvordan koden er skrevet -->
 
-<section class="about-hero"> <!--Viktig, den er bakgrund og at bla bla-->
+<section class="om-hero"> <!--Viktig, den er bakgrund og at bla bla-->
 
-<div class="about-side">   <!-- GJør nå, css grid osv-->
-    <div class="about-innhold"> <!-- Gjør display flex, column gap. (er space'en mellom about me og hjemmeprosjekter)-->
-        <div class="about-text">  <!-- Ingenting, NVM gjør noe for CSS grid placement-->
-            <p id="about-title">WEB DEVELOPER AND DESIGNER</p> <!-- Linker til index tittelen, sier bare noe om farge-->
-            <h1 id="about-navn">Henrik Hasle</h1> <!-- Ingenting for nå. Kan lenke den til index navn, eller ikke. Har ikke bestemt meg enda-->
-            <p id="about-info"> <!--Gjør ingenting heller--> I'm intrested in video games, music and fitness. If im not gaming or working on projects, I will be working out. 
+<div class="om-side">   <!-- GJør nå, css grid osv-->
+    <div class="om-innhold"> <!-- Gjør display flex, column gap. (er space'en mellom about me og hjemmeprosjekter)-->
+        <div class="about-text">  <!-- Ingenting, NVM gjør noe for CSS grid placement
+                                        Den er altså ikke linket i CSS-->
+            <p id="om-title">UTVIKLER OG DESIGNER</p> <!-- Linker til index tittelen, sier bare noe om farge-->
+            <h1 id="om-navn">Henrik Hasle</h1> <!-- Ingenting for nå. Kan lenke den til index navn, eller ikke. Har ikke bestemt meg enda-->
+            <p id="om-info"> <!--Gjør ingenting heller--> 
+                Jeg er intresert i gaming, musikk og trening. Hvis jeg ikke gamer eller jobber med et prosjekt så trener jeg.
+                Jeg har vært intresert i koding og IT ganske lenge, men jeg begynte først orgentlig når jeg begynte på skolen her.
+                Pappa er veldig flink innen for IT, så han er en stor hjelp. Så jeg koser meg veldig med IM, (spesielt IT delen).
+                Mesteparten av tiden min utenfor skolen bruker jeg på prosjekter, nesten alltid skole relatert.
+                Jeg prøver å gjøre det så bra som mulig, fordi min kjappe forbedring er en stor motivasjon.
+                <!--
+                I'm intrested in video games, music and fitness. If im not gaming or working on projects, I will be working out. 
                 It's more recently I picked up coding. My dad is very expirienced in that field. So I am now following that path and greatly enjoying it.
                 Most of the time I spend working on projects, are for school. 
-                I try go above and beyond, as I want to improve rapidly and get top grades!
+                I try go above and beyond, as I want to improve rapidly and get top grades! -->
             </p>
         </div>
 <!--Vel her ble det noe, burde forandre på ting her senere (funksjoner)-->   
     
         <div class="hjemme-prosjekter-box"> <!-- Gjør for nå ingenting-->
-            <p id="hjemme-prosjekt-text"> <!-- Gjør igjen ingenting-->Here are some of the projects im more proud of, most of them are done in school. 
+            <p id="hjemme-prosjekt-text"> <!-- Gjør igjen ingenting-->
+                Her er noen av prosjektene jeg er mer stolt av, mesteparten har jeg gjordt på skolen.
+                Jeg har også gjordt noen prosjekter hjemme, men de er noe spesifikt jeg ønsket kjapt gjordt. Så da vibekodet jeg noe som en hjelp til meg.
+                Jeg er mest fokusert på læring, fordi jeg vil fortsette min kjappe framgang i faget. Jeg føler at du vil kunne see den forbedringen i prosjektene mine over tid.
+<!--
+                Here are some of the projects im more proud of, most of them are done in school. 
                 But i have also done some at home, those are more a spesific need or idea i got. So i vibecode for a bit and then go back to my school projects. 
                 As i am still in the learning phase and want to constandly learn more and improve. I belive you can see my steady improvment in my work </p>
-
+-->
             <div class="home-projects"> <!--Gjør ingenting-->
                 <div class="about-tags"> <!-- Gjør veldig mye, men burde nok forandre på ting-->
                     <ul class="about-tag">
-                        <li><a class="loft" href="https://github.com/00Zarroc/Portef-lje">Portefølje</a></li>
-                        <li><a class="loft" href="projects.html">Oppdrag 1</a></li>
-                        <li><a class="loft" href="projects.html">Mobil app</a></li> 
-                        <li><a class="loft" href="projects.html">BranchLog</a></li>
+                        <li><a class="løft" href="https://github.com/00Zarroc/Portef-lje">Portefølje</a></li>
+                        <li><a class="løft" href="projects.html">Oppdrag 1</a></li>
+                        <li><a class="løft" href="projects.html">Mobil app</a></li> 
+                        <li><a class="løft" href="projects.html">BranchLog</a></li>
                     </ul>
                    
                 </div>
@@ -57,8 +70,8 @@
         </div>
     </div>
     <div class="my-video"> <!-- Gjør ingenting-->
-        <h2>Video about me</h2>
-            <video controls muted>
+        <h2>Video om meg</h2>
+            <video controls muted> <!-- W3 school steal, men er placeholder for nå-->
                 <source src="Bilder/Levering_stopmotion_portifølje.mp4" type="video/mp4">
                 <source src="movie.ogg" type="video/ogg">
                 Your browser does not support HTML video.
