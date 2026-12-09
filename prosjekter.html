@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nb"> <!-- Byttet fra auto EN, til nb for norsk bokmål-->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,9 +16,9 @@
         <a href="index.html"><img id="logo" src="Bilder/HH-logo-white.png" alt="logo"></a>
             <nav class="meny">
                 <a href="index.html"><h3>Hjem</h3></a>
-                <a href="about.html"><h3>Om</h3></a>  
-                <a href="projects.html" class="active"><h3>Prosjekter</h3></a>
-                <a href="contacts.html"><h3>Kontakt</h3></a> 
+                <a href="om.html"><h3>Om</h3></a>  
+                <a href="prosjekter.html" class="active"><h3>Prosjekter</h3></a>
+                <a href="kontakt.html"><h3>Kontakt</h3></a> 
             </nav>
     </div>
 
@@ -31,7 +31,7 @@
 
         <a class="card" href="Tidligere_Prosjekter/Oppdrag1/index.html"> <!--Jeg vet ikke om dette vil funke, men en kan håpe-->
             <div class="card-media">
-            <img src="Bilder/Oppdrag_1.png" alt="Bilde av nettsiden">
+            <img src="Bilder/Oppdrag_1.png" alt="Bilde av lacrosse nettsiden"> 
             </div>
             <div class="card-body">
             <p class="card-meta">Oppdrag 1, 2026</p>
@@ -39,7 +39,8 @@
             <p class="card-text">Dette er det første oppdraget vi fikk, på 5 dager føler jeg at det ble et veldig bra resultat.
                 Spesielt, med tanke på at det var første gang.</p>
             <ul class="tags">
-                <li>Html</li>
+                <li>Skole Oppdrag</li>
+                <li>HTML</li>
                 <li>CSS</li>
             </ul>
             </div>
@@ -52,44 +53,46 @@
             <div class="card-body">
             <p class="card-meta">Mobilapp, 2026</p>
             <h3 class="card-title">Mobil App design</h3>
-            <p class="card-text">Egentlig et veldig kult oppdrag, vi hadde 7timer på å komme på og designe en mobil app, før vi skulle fremføre for investore. 
+            <p class="card-text">Egentlig et veldig kult oppdrag, vi hadde 7timer på å komme på og designe en mobil app, før vi skulle fremføre for investorer. 
                 Jeg satt hjemme i flere timer for å komme langt nok på produktet. Så vi skulle være klare.
                 Jeg skulle gjøre pitchen, så skulle vi sammen framføre for appen. Ble stolt når vi vant beste pitch.</p>
             <ul class="tags">
                 <li>Figma</li>
                 <li>Illustrator</li>
-                <li>Framføring</li>
+                <li id="fancy">Framføring</li> 
             </ul>
             </div>
         </a>
 
         <a class="card" href="https://github.com/00Zarroc/Portef-lje"> 
             <div class="card-media">
-            <img src="Bilder/Portefølje_bildet.png" alt="Bilde av designmanualen">
+            <img src="Bilder/Portefølje_bildet.png" alt="Bilde av porteføljen"> <!-- Trengs å byttes, gammelt-->
             </div>
             <div class="card-body">
             <p class="card-meta">Portefølje, 2026</p>
             <h3 class="card-title">Portefølje</h3>
-            <p class="card-text">Første oppdrag med orgentlig god tid, så da hadde jeg høy selvforventninger. 
+            <p class="card-text">Første oppdrag med orgentlig god tid, så da hadde jeg høye forventninger til meg selv. 
                 Jeg lærte utrolig mye under arbeidet, så det har vært en veldig kul prosess. </p>
             <ul class="tags">
                 <li>HTML</li>
                 <li>CSS</li>
                 <li>Illustrator</li>
-                <li>Fima</li>
+                <li>Figma</li>
+                <li id="fancy">Server hosting</li>
             </ul>
             </div>
         </a>
 
         <a class="card" href="https://udeoslokommuneno-my.sharepoint.com/:p:/r/personal/hehaa049_osloskolen_no/Documents/Kuben_IM_VG1/H%C3%B8st_semester/IM/Oppdrag2_HH_IMA/Designmanual/%C3%98kern%20Basket%20IL%20desingmanual%20INLEVERING.pptx?d=w7e2e210ce3f444b991ee00ced57ef954&csf=1&web=1&e=9I1yrm"> <!-- Kopi av den tidligere-->
             <div class="card-media">
-            <img src="Bilder/Oppdrag_2.png" alt="Bilde av designmanualen">
+            <img src="Bilder/Oppdrag_2.png" alt="Bilde av designmanualen"> <!-- Trengs å byttes, gammelt-->
             </div>
             <div class="card-body">
             <p class="card-meta">Oppdrag 2, 2026</p>
             <h3 class="card-title">Økern basket, designprofil</h3>
             <p class="card-text">Dette er det andre oppdraget vi fikk, på 4 dager føler jeg at jeg gjorde en veldig god jobb</p>
             <ul class="tags">
+                <li>Skole Oppdrag</li>
                 <li>Power point</li>
                 <li>Illustrator</li>
                 <li>Photoshop</li>
@@ -106,7 +109,7 @@
             <h3 class="card-title">En Stop motion film</h3>
             <p class="card-text">Dette var noe vi brukte er par dager på, jeg likte oppgaven, men jeg liker mer ekte video redigering ;)</p>
             <ul class="tags">
-                <li>Premier</li>
+                <li>Premiere</li>
                 <li>Kamera</li>
             </ul>
             </div>
@@ -120,24 +123,23 @@
         <h2 class="gruppe-tittel">Home projects</h2>
         <div class="grid">
 
-        <a class="card" href="Github"> <!-- Hvis dette blir med til slutten har jeg feilet, det er helt krise. Jeg kommer bare OVER HODE IKKE PÅ BRA NAVN-->
+        <a class="card" href="https://github.com/00Zarroc?tab=repositories"> <!-- Hvis dette blir med til slutten har jeg feilet, det er helt krise. Jeg kommer bare OVER HODE IKKE PÅ BRA NAVN-->
             <div class="card-media">
             <img src="Bilder/placeholder.jpg" alt="">
             </div>
             <div class="card-body">
             <p class="card-meta">Nettside for salg av trearbeid</p>
             <h3 class="card-title">Nettside for trearbeid</h3>
-            <p class="card-text">Dette er noe jeg har begynt og designe for broren min, han er utrolig flink til å lage ting av tree. Så jeg har tenkt til å lage han en nettside for salg</p>
+            <p class="card-text">Dette er noe jeg har begynt og designe for broren min, han er utrolig flink til å lage ting av tre. Så jeg har tenkt til å lage han en nettside for salg</p>
             <ul class="tags">
-                <li>Html</li>
+                <li>HTML</li>
                 <li>CSS</li>
-                <li>Java script</li>
                 <li>IKKE FERDIG</li>
             </ul>
             </div>
         </a>
 
-        <a class="card" href="Tidligere_Prosjekter/BranchLog/Claude_finished_versjons/Task_1/app.html"> <!-- Kopi av den tidligere-->
+        <a class="card" href="https://github.com/00Zarroc/BranchLog"> <!-- Kopi av den tidligere-->
             <div class="card-media">
             <img src="Bilder/placeholder2.jpg" alt="">
             </div>
@@ -147,16 +149,14 @@
             <p class="card-text">Jeg skriver vanligvis notater i word, men det blir så uoversiktlig fordi jeg hopper fram og tilbake. 
                 Så det er sånn at det lett er mulig og holde styr på prosjekter arbeid osv</p>
             <ul class="tags">
-                <li>Html</li>
+                <li>HTML</li>
                 <li>CSS</li>
-                <li>Java Script</li>
-                <li>Server hosting</li>
                 <li>IKKE FERDIG</li>
             </ul>
             </div>
         </a>
 
-        <a class="card" href="Tidligere_Prosjekter/Trello_Project/index.html"> <!-- Kopi av den tidligere-->
+        <a class="card" href="https://github.com/00Zarroc/Trello-project"> <!-- Kopi av den tidligere-->
             <div class="card-media">
             <img src="Bilder/placeholder3.jpg" alt="">
             </div>
@@ -165,11 +165,9 @@
             <h3 class="card-title">Trello Copy</h3>
             <p class="card-text">Jeg likte egentlig veldig godt trello, men jeg hadde ikke noe lyst til å betale. Så jeg jobber med å lage min egen</p>
             <ul class="tags">
-                <li>Html</li>
+                <li>HTML</li>
                 <li>CSS</li>
-                <li>Java Script</li>
-                <li>Server hosting</li>
-                <li>IKKE FERDIG</li>
+                <li>Ikke ferdig</li>
             </ul>
             </div>
         </a>
