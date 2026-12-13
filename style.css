@@ -201,14 +201,14 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 .contact-knapp:hover {
     transform: translateY(-8px);
     box-shadow: 0 16px 32px var(--green); /*Ikke bestemt farge enda*/
-    color: var(--bg-bottom);
+    color: var(--text);
     transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 
 .project-knapp:hover {
     transform: translateY(-8px);
     box-shadow: 0 16px 32px var(--purple); /*Ikke bestemt farge enda*/
-    color: var(--purple);
+    color: var(--text);
     transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 /*//////////////       Under er contact knappen                 //////////////7*/
@@ -237,10 +237,11 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 }
 
 /* Farge, når hover */
-.store-knapper :hover {
+/* Jeg trenger det ikke, men det kan overskrive det på hver spesifikke hvis jeg hadde ønsket
+. store-knapper :hover {
   color: var(--text);
 }
-
+*/
 /*//////////////       Under er project knappen                 //////////////7*/
 
 /*Lik som på contact*/
@@ -294,7 +295,7 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     max-width: 1400px;                  /*Litt temp egentlig, vil bare see på noe*/
-    gap: 64px; /*Hvor stor plass mellom de 2 radene*/
+    gap: 164px; /*Hvor stor plass mellom de 2 radene*/
     color: var(--text);
 
     margin: 0 auto
@@ -363,7 +364,20 @@ nav a:hover { /*Gjør det for UX, sånn at den matcher de andre knappene, og for
 .my-video { 
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 50px;
+    width: 80%;
+    justify-content: center;
+}
+
+.om-meg-video {
+    box-shadow: 0 6px 12px var(--green);
+}
+
+#video-overskrift {
+    display: flex;
+    color: var(--green);
+    justify-content: center;
+    padding-bottom: 50px;
 }
 
 /*                    Mobil Layout                             */
